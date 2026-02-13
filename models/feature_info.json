@@ -1,0 +1,8 @@
+{
+  "solar_flux": {"unit": "sfu", "desc": "태양 전파 플럭스. 값이 높을수록 활동성 증가."},
+  "kp_index": {"unit": "0-9", "desc": "지자기 교란 지수. 값이 높을수록 불안정."},
+  "proton_density": {"unit": "p/cm^3", "desc": "태양풍 입자 밀도. 높을수록 활동성 증가 경향."},
+  "solar_speed": {"unit": "km/s", "desc": "태양풍 속도. 높을수록 활동성 증가."},
+  "bt": {"unit": "nT", "desc": "전체 자기장 세기. 높을수록 활동성 증가."},
+  "bz_gsm": {"unit": "nT", "desc": "남북 성분. 음수일수록 지자기 교란 가능성 증가."}
+}
